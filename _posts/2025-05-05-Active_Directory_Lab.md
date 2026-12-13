@@ -6,6 +6,7 @@ tags: [active-directory, windows-server, lab, qemu, Net-NTLM]
 image:
   path: /assets/img/posts/Active_Directory_Lab/image-34.png
   alt: Active Directory Lab
+published: false
 ---
 
 ## Giới thiệu
